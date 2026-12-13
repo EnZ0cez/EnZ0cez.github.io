@@ -1,0 +1,9 @@
+{
+  "install": "(command -v docsify >/dev/null 2>&1 || npm install -g docsify-cli --no-audit --no-fund) && python3 -m pip install --no-input \"langchain<1\" langchain-openai requests beautifulsoup4 python-dotenv bilibili-api-python",
+  "terminals": [
+    {
+      "name": "docsify",
+      "command": "docsify serve . --port 3000 --no-open"
+    }
+  ]
+}
